@@ -1,0 +1,359 @@
+/* ------------------ */
+/* ROOT VARIABLES     */
+/* ------------------ */
+:root {
+    --bg: #f2f2f2;
+    --white: #ffffff;
+    --dark: #2a2a2a;
+    --gray: #6d6d6d;
+    --accent: #4e4e4e;
+    --shadow: rgba(0,0,0,0.1);
+    --radius: 10px;
+  }
+  
+  /* ------------------ */
+  /* GENERAL STYLES     */
+  /* ------------------ */
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--dark);
+    line-height: 1.6;
+  }
+  
+  img {
+    max-width: 100%;
+    display: block;
+  }
+  
+  /* Section titles */
+  .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+  }
+  
+  /* Buttons */
+  .btn {
+    display: inline-block;
+    background: var(--dark);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background: var(--accent);
+  }
+  
+  /* ------------------ */
+  /* NAVIGATION          */
+  /* ------------------ */
+  header {
+    background: #181818; /* black header */
+    box-shadow: 0 2px 5px var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+  }
+  
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    color: #ffffff; /* ensures text inside nav is white */
+  }
+  
+  .logo {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #ffffff; /* changed from var(--dark) to white */
+    font-size: 1rem;
+  }
+  
+  .nav-links li a:hover {
+    color: var(--gray); /* keep hover effect */
+  }
+  
+  
+  /* Mobile toggle button */
+  .menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+  }
+  
+  /* ------------------ */
+  /* HERO SECTION        */
+  /* ------------------ */
+  #hero {
+    height: 75vh;
+    background: 
+      linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), /* dark overlay for text readability */
+      url("assets/hero4.jpg") center/cover no-repeat; /* replace with your image path */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+  }
+  
+  
+  
+  .hero-inner h2 span {
+    color: var(--gray);
+    font-weight: bold;
+  }
+  
+  .hero-inner p {
+    margin: 10px 0 25px 0;
+    font-size: 1.2rem;
+  }
+  
+  /* ------------------ */
+  /* ABOUT               */
+  /* ------------------ */
+  .about-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 0 40px;
+  }
+  
+  .profile-img {
+    width: 220px;
+    border-radius: var(--radius);
+    box-shadow: 0 3px 8px var(--shadow);
+  }
+  
+  .contact-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* NEW — aligns both sections at the top */
+    gap: 40px;
+    padding: 0 40px;
+    flex-wrap: wrap;
+    text-align: left; /* ensures consistent text alignment */
+  }
+  
+  .contact-form {
+    width: 100%;
+    max-width: 400px; /* keeps original width */
+    padding: 25px;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px var(--shadow);
+    box-sizing: border-box; /* fixes right padding issue */
+  }
+  
+  .contact-links {
+    width: 100%;
+    max-width: 400px; /* same width as form */
+    padding: 20px;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px var(--shadow);
+  }
+  
+  .contact-links a {
+    display: block;
+    margin: 6px 0;
+    color: var(--dark);
+    text-decoration: none;
+  }
+  
+  
+  /* ------------------ */
+  /* SKILLS              */
+  /* ------------------ */
+  .skills-container {
+    padding: 0 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+  
+  .skill {
+    background: linear-gradient(135deg, #000000, #333333); /* skill boxes black gradient */
+    padding: 14px 25px;
+    border: 1px solid #444444; /* slightly darker border for contrast */
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 2px 5px var(--shadow);
+    transition: 0.3s ease;
+    color: #ffffff; /* text white for readability */
+  }
+  
+  .skill:hover {
+    background: linear-gradient(135deg, #111111, #555555); /* darker hover */
+    transform: translateY(-2px);
+    color: #ffffff;
+  }
+  
+  /* ------------------ */
+  /* PROJECTS            */
+  /* ------------------ */
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    padding: 0 40px;
+    gap: 25px;
+  }
+  
+  .project-card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: 0 4px 8px var(--shadow);
+  }
+  
+  .project-card h3 {
+    margin-top: 10px;
+  }
+  
+  .project-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .project-link:hover {
+    color: var(--gray);
+  }
+  
+  /* ------------------ */
+  /* CONTACT             */
+  /* ------------------ */
+  .contact-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 0 40px;
+    flex-wrap: wrap;
+  }
+  
+  .contact-form {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px var(--shadow);
+    width: 320px;
+  }
+  
+  .contact-form label {
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border-radius: var(--radius);
+    border: 1px solid var(--gray);
+    box-sizing: border-box; /* <-- ADD THIS */
+  }
+  
+  .about-text p {
+    font-size: 1.15rem;
+    line-height: 1.75;
+  }
+  
+  
+  
+  .submit-btn {
+    width: 100%;
+  }
+  
+  .contact-links {
+    text-align: center;
+  }
+  
+  .contact-links a {
+    display: block;
+    margin: 8px;
+    color: var(--dark);
+    text-decoration: none;
+  }
+  
+  .contact-links a:hover {
+    color: var(--gray);
+  }
+  
+  /* ------------------ */
+  /* FOOTER              */
+  /* ------------------ */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--white);
+    margin-top: 40px;
+    box-shadow: 0 -2px 5px var(--shadow);
+  }
+  
+  /* ------------------ */
+  /* RESPONSIVE DESIGN   */
+  /* ------------------ */
+  @media (max-width: 900px) {
+    .about-wrapper {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  
+  @media (max-width: 700px) {
+    .nav-links {
+      position: absolute;
+      top: 65px;
+      right: 0;
+      background: #181818; /* match header black */
+      width: 100%;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px 0;
+      display: none;
+      box-shadow: 0 2px 8px var(--shadow);
+      text-align: center; /* center the links */
+    }
+  
+    .nav-links li a {
+      color: #ffffff; /* make links visible on black background */
+      font-size: 1.1rem;
+    }
+  
+    .nav-links li a:hover {
+      color: var(--gray);
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  
+    .menu-toggle {
+      display: block;
+      color: #ffffff; /* hamburger icon visible */
+    }
+  }
+  
+  

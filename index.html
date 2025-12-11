@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segovia (41-ITE-02)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER & NAV -->
+  <header>
+    <nav class="nav">
+      <h1 class="logo">Joenas D. Segovia</h1>
+
+      <!-- Mobile Toggle -->
+      <div class="menu-toggle" id="menuToggle">
+        ☰
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <h2>Hello, I'm <span>Segovia</span></h2>
+      <p>Turning Ideas Into Functional Web Applications</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+
+      <article class="about-wrapper">
+        <img src="assets/main.jpg" alt="Profile Photo" class="profile-img">
+
+        <div class="about-text">
+          <p>
+            I am an IT student with an interest in building simple and functional web projects. 
+            I enjoy practicing web design, experimenting with layouts, and learning the essential tools
+            used in modern front-end development. This portfolio presents some of the projects I’ve worked 
+            on academically and personally.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-container">
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">Responsive Design</span>
+        <span class="skill">Web Deployment</span>
+        <span class="skill">Git & GitHub</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <img src="assets/port.png" alt="Project Screenshot">
+          <h3>Simple HTML and CSS Portfolio</h3>
+          <p>Simple HTML and CSS Portfolio:
+            A clean and responsive personal portfolio built with only HTML and CSS to showcase my skills and projects.
+            I learned to structure semantic HTML, apply responsive CSS, and follow accessibility best practices.</p>
+          <a href="#" class="project-link" target="_blank">View Code</a>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/iriss.png" alt="Project Screenshot">
+          <h3>Interactive Recruitment Information System (IRIS)</h3>
+          <p>A web-based system that simplifies recruitment by managing applicants and streamlining HR processes.
+            I have gained experience in designing database-driven applications and improving efficiency through system automation.</p>
+          <a href="#" class="project-link" target="_blank">View Code</a>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/sporty.png" alt="Project Screenshot">
+          <h3>Sporty Ka? Management System (Ongoing Capstone Project)</h3>
+          <p>A comprehensive system to manage court bookings, sessions, payments, and staff operations for Proving Grounds Sports Center located at San Jacinto, Pangasinan.
+            I have gained skills in project management, system integration, and full-stack development while leading a team project.</p>
+          <a href="#" class="project-link" target="_blank">View Code</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-wrapper">
+
+        <form class="contact-form">
+          <label>Name</label>
+          <input type="text" placeholder="Your Name" required>
+
+          <label>Email</label>
+          <input type="email" placeholder="your@email.com" required>
+
+          <label>Message</label>
+          <textarea placeholder="Write your message..." required></textarea>
+
+          <button type="submit" class="btn submit-btn">Send</button>
+        </form>
+
+        <div class="contact-links">
+          <h3>Find Me Online</h3>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 My Portfolio — All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // MOBILE MENU
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.onclick = () => {
+      nav.classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>
